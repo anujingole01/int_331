@@ -1,0 +1,10 @@
+OrderID: 1001 | Product: Laptop | Qty: 1 | Price: 65000
+OrderID: 1002 | Product: Mouse | Qty: 2 | Price: 800
+OrderID: 1003 | Product: Keyboard | Qty: 1 | Price: 1200
+OrderID: 1004 | Product: Monitor | Qty: 1 | Price: 9500
+OrderID: 1005 | Product: USB Cable | Qty: 3 | Price: 300
+OrderID: 1006 | Product: Headphones | Qty: 1 | Price: 2500
+OrderID: 1007 | Product: Smartphone | Qty: 1 | Price: 32000
+OrderID: 1008 | Product: SSD | Qty: 1 | Price: 4500
+OrderID: 1009 | Product: Mousepad | Qty: 1 | Price: 200
+OrderID: 1010 | Product: Router | Qty: 1 | Price: 3500
